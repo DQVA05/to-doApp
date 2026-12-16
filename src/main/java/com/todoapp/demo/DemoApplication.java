@@ -2,6 +2,8 @@ package com.todoapp.demo;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+/** Punto de entrada de la API de tareas (to-do). */
 @SpringBootApplication
 public class DemoApplication {
 
